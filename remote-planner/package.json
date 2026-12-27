@@ -1,0 +1,16 @@
+{
+  "name": "desknote-remote-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker + D1 MCP Streamable HTTP remote planner and Windows huynote pull agent for Desknote",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "agent:once": "node agent/cli.js --once",
+    "agent:loop": "node agent/cli.js --loop",
+    "provision": "node scripts/provision-device.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

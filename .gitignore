@@ -19,3 +19,7 @@ customize.py
 .env.*
 *.dpapi*
 inbox-local.json
+
+/remote-planner/worker/wrangler.toml
+/remote-planner/agent-state.json
+/remote-planner/.dev.vars
